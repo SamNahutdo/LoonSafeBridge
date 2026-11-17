@@ -1,0 +1,5 @@
+bridge-backend/.venv/
+bridge-backend/__pycache__/
+node_modules/
+*.py[cod]
+.env

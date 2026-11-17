@@ -1,0 +1,9 @@
+{
+  "name": "loonsafe-bridge-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "start": "node serve.mjs"
+  }
+}
