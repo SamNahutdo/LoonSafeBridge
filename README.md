@@ -1,4 +1,4 @@
-# LoonSafe Bridge
+# LoonSafe Bridge - NOT YET DONE ( IN DEVELOPMENT )
 
 The website’s main page shows only the latest earthquake time and magnitude. **Magnitude** here is the percentage of changed camera pixels when a shake is detected. A webcam cannot measure Richter magnitude, so this camera movement estimate is not represented as a seismic reading.
 
